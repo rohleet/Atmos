@@ -1,0 +1,64 @@
+.upcoming-hours-header {
+    width: 100%;
+    /* background-color: aliceblue; */
+    flex: 1;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    margin-bottom: 5px;
+}
+
+.upcoming-hours {
+    padding-left: 10px;
+}
+
+.spcace-between{
+    flex: 1;
+}
+
+.next-days {
+    padding-right: 10px;
+    color: rgb(32, 32, 32);
+    margin-left: 10px;
+}
+
+#next-day {
+    border-radius: 20px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 0;
+    
+
+    transition: all .5s ease;
+}
+
+#next-day:hover {
+    box-shadow: 0px 0px 10px #5D9CE6;
+    transform: scale(1.05);
+}
+
+#prev-day {
+    border-radius: 20px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 0;
+
+    transition: all .5s ease;
+}
+
+#prev-day:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px #5D9CE6;
+}
+
+.chart {
+    width: 100%;
+    /* background-color: aqua; */
+    flex: 5.5;
+    border-radius: 20px;
+}

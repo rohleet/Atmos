@@ -1,0 +1,112 @@
+.temperature {
+    margin-top: 10px;
+
+    flex: 3;
+    width: 100%;
+
+    box-sizing: border-box;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.temp-inner-group {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.temp-and-condition {
+    flex: 1;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrow-button {
+    height: 100%;
+    border: 0;
+    background-color: transparent;
+
+
+    padding-bottom: 30px;
+    
+}
+
+.arrow-icon {
+    width: 15px;
+    transition: all .5s ease;
+}
+
+.arrow-icon:hover {
+    transform: scale(2);
+}
+
+.temp-text{
+    flex: 4;
+    width: 100%;
+    color: white;
+
+    font-size: 160px;
+    padding-left: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.temp-condition {
+    flex: 1;
+    width: 100%;
+    /* background-color: black;  */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-top: -30px;
+    margin-left: -60px;
+}
+
+.weather-condition-image {
+    width: 100%;
+    height: 100%;
+    
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conditions {
+    box-sizing: border-box;
+    padding-right: 20px;
+    width: 170px;
+}
+
+.weather-details {
+    margin-top: 10px;
+    box-sizing: border-box;
+    padding: 15px;
+    padding-top: 13px;
+    padding-left: 18px;
+    font-size: 15px;
+    line-height: 22px;
+    color: white;
+    border-radius: 20px;
+    border-color: white;
+    border-width: 1px;
+    border-style: solid;
+
+    transition: all .5s ease;
+}
+
+.weather-details:hover{
+    background-color: #5D9CE6;
+    color: black;
+    transform: scale(1.4);
+}

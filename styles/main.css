@@ -1,0 +1,45 @@
+/* body {
+  background-color: #B5D8FE;
+  height: 100dvh;
+  width: 100dvw;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+} */
+
+body {
+  background-color: #B5D8FE;
+  height: 100dvh; /* modern fallback */
+  width: 100dvw; /* modern fallback */
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  font-family: 'Inter', sans-serif;
+}
+
+
+.main-contianer {
+    background-color: #5D9CE6;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+
+

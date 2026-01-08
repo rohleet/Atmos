@@ -1,0 +1,79 @@
+.location-and-temperature {
+    width: 100%;
+    flex: 8;
+
+    /* background-color: white; */
+
+    margin-bottom: 10px;
+    margin-top: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.location {
+    flex: 1.5;
+    width: 100%;
+    /* background-color: aqua; */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.location-group{
+    width: 100%;
+    flex: 1.5;
+    /* background-color: aqua; */
+
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+}
+
+.location-icon{
+    padding-top: 5px;
+}
+
+#location-icon-image {
+    width: 50px;
+    margin: 0;
+}
+
+.location-text {
+    margin-left: -5px;
+    flex: 1;
+    color: white;
+    font-size: 35px;
+}
+
+.date-and-time{
+    width: 100%;
+    flex: 1;
+
+    margin-top: -7px;
+}
+
+.date-text {
+    flex: 1;
+    color: white;
+    padding-left: 11px;
+}
+
+.time-text{
+    flex: 1;
+
+    display: flex;
+    flex-direction: row-reverse;
+    
+    color: white;
+
+    font-size: 66px;
+
+    position: fixed;
+    top: 120px;
+    left: 340px;
+}
+
+

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmos</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/simple-weather-style.css">
+    <link rel="stylesheet" href="styles/detailed-weather-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/detailed-weather-grid-card.css">
+    <link rel="stylesheet" href="styles/upcoming-weather-style.css">
+    <link rel="stylesheet" href="styles/simple-weather-header-style.css">
+    <link rel="stylesheet" href="styles/location-temperature-style.css">
+    <link rel="stylesheet" href="styles/temperature-style.css">
+</head>
+<body>
+    <div class="main-contianer">
+        <div class="simple-weather">
+
+            <div class="simple-weather-header">
+
+                <div class="add-location">
+                    <button id="add">+</button>
+                </div>
+
+                <div class="locations">
+                    <div class="dots">
+
+                    </div>
+                    <div class="dots">
+                        
+                    </div>
+                    <div class="dots">
+                        
+                    </div>
+                </div>
+
+                <div class="toggle">
+
+                    <div class="temperature-unit">°C</div>
+
+                    <div class="toggle-back">
+                        <div class="toggler">
+
+                        </div>
+                    </div>
+
+                    <div class="temperature-unit">°F</div>
+
+                </div>
+
+            </div>
+
+            <div class="location-and-temperature">
+
+                <div class="location">
+                    <div class="location-group">
+                        <div class="location-icon">
+                            <img src="src/icons/location.png" alt="" id="location-icon-image">
+                        </div>
+                        <div class="location-text">
+                            New York
+                        </div>
+                    </div>
+                    <div class="date-and-time">
+                        <div class="date-text">
+                            Today 28 September
+                        </div>
+                        <div class="time-text">
+                            13:21
+                        </div>
+                    </div>
+                </div>
+
+                <div class="temperature">
+                    <div class="temp-inner-group">
+                        <button class="arrow-button">
+                            <img src="src/icons/left-arrow-icon.png" alt="" class="arrow-icon">
+                        </button>
+                        <div class="temp-and-condition">
+                            <div class="temp-text">
+                                27°
+                            </div>
+                            <div class="temp-condition">
+                                Sunny
+                            </div>
+                        </div>
+                        <button class="arrow-button">
+                            <img src="src/icons/right-arrow-icon.png" class="arrow-icon" alt="">
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="weather-condition-image">
+                <img src="src/weather-conditions/wi-day-sunny.png" alt="" class="conditions">
+                <div class="weather-details">
+                    The high for today is expected to be around 29°C, with a low of 24°C. The conditions will remain generally cloudy, with moderate rain expected at some points during the day. The evening and night will also be cloudy, with a possibility of a thunderstorm around early night.
+                </div>
+            </div>
+
+        </div>
+
+        <div class="detailed-weather">
+
+            <div class="header">
+
+                <div class="header-left-section">
+
+                    <div class="welcome-back">
+                        Welcome back Tony!
+                    </div>
+
+                    <div class="checkout">
+                        Check out today's weather information
+                    </div>
+
+                </div>
+
+                <div class="header-right-section">
+
+                    <div class="profile-photo">
+                        <img src="src/dps/ef0dec7cb8b80b65ae925ccb9286f567.jpg" alt="" class="profile-image"> 
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="upcoming-weather">
+                
+                <div class="upcoming-hours-header">
+
+                    <div class="upcoming-hours">
+                        Upcoming hours
+                    </div>
+
+                    <div class="spcace-between"></div>
+
+                    <div id="prev-days">
+                        <button id="prev-day">Previous day</button>
+                    </div>
+
+                    <div class="next-days">
+                        <button id="next-day">Next day</button>
+                    </div>
+
+                </div>
+
+                <div class="chart">
+
+                </div>
+
+            </div>
+
+            <div class="more-details-of-current-weather">
+
+                <div class="heading-more-details">
+                    More details of today's weather
+                </div>
+
+                <div class="details-grid">
+
+                    <div class="property-container">
+
+                        <div class="property-header">
+
+                            <div class="property-left-section">
+                                Humidity
+                            </div>
+
+                            <div class="between-space">
+
+                            </div>
+
+                            <div class="property-icon">
+                                <img src="src/icons/wi-humidity.png"  id="humidity" alt="" class="icons">
+                            </div>
+
+                        </div>
+
+                        <div class="values">
+                            82%
+                        </div>
+
+                        <div class="condition">
+                            Bad
+                        </div>
+
+                    </div>
+
+                    <div class="property-container">
+                        
+                        <div class="property-header">
+
+                            <div class="property-left-section">
+                                Wind
+                            </div>
+
+                            <div class="between-space">
+
+                            </div>
+
+                            <div class="property-icon">
+                                <img src="src/icons/wi-strong-wind.png" alt="" class="icons">
+                            </div>
+                            
+                        </div>
+
+                        <div class="values">
+                            82%
+                        </div>
+
+                    </div>
+
+                    <div class="property-container">
+
+                        <div class="property-header">
+                            
+                            <div class="property-left-section">
+                                Precipitation
+                            </div>
+
+                            <div class="between-space">
+
+                            </div>
+
+                            <div class="property-icon">
+                                <img src="src/icons/wi-sleet.png" alt="" class="icons">
+                            </div>
+
+                        </div>
+
+                        <div class="values">
+                            82%
+                        </div>
+
+                    </div>
+
+                    <div class="property-container">
+
+                        <div class="property-header">
+
+                            <div class="property-left-section">
+                                UV Index
+                            </div>
+
+                            <div class="between-space">
+                                
+                            </div>
+
+                            <div class="property-icon">
+                                <img src="src/icons/wi-day-sunny.png" alt="" class="icons">
+                            </div>
+                            
+                        </div>
+
+                        <div class="values">
+                            82%
+                        </div>
+
+                        <div class="condition">
+                            Bad
+                        </div>
+                        
+                    </div>
+
+                    <div class="property-container">
+
+                        <div class="property-header">
+
+                            <div class="property-left-section">
+                                Feels like
+                            </div>
+
+                            <div class="between-space">
+
+                            </div>
+
+                            <div class="property-icon">
+                                <img src="src/icons/wi-thermometer.png" id="thermometer" class="icons">
+                            </div>
+                            
+                        </div>
+
+                        <div class="values">
+                            82%
+                        </div>
+                        
+                    </div>
+
+                    <div class="property-container">
+
+                        <div class="property-header">
+
+                            <div class="property-left-section">
+                                Chance of rain
+                            </div>
+
+                            <div class="between-space">
+
+                            </div>
+
+                            <div class="property-icon">
+                                <img src="src/icons/wi-umbrella.png" alt="" class="icons">
+                            </div>
+                            
+                        </div>
+
+                        <div class="values">
+                            82%
+                        </div>
+                        
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
